@@ -1264,7 +1264,7 @@
           <mxGeometry x="14" y="14" width="7" height="7" as="geometry" />
         </mxCell>
         <mxCell id="rotation-input-channel-2-r3-c4" value="" style="rounded=0;fillColor=#e4dbd2;strokeColor=#343F51;strokeWidth=1;html=1;whiteSpace=wrap;fontFamily=Times New Roman, Georgia, serif;fontColor=#20242A;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;spacing=0;overflow=visible;" parent="rotation-input-channel-2" vertex="1">
-          <mxGeometry x="21" y="14" width="7" height="7" as="geometry" />
+          <mxGeometry x="21" y="14" width="13" height="7" as="geometry" />
         </mxCell>
         <mxCell id="rotation-input-channel-2-r3-c5" value="" style="rounded=0;fillColor=#efebe7;strokeColor=#FFFFFF;strokeWidth=0.45;html=1;whiteSpace=wrap;fontFamily=Times New Roman, Georgia, serif;fontColor=#20242A;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;spacing=0;overflow=visible;" parent="rotation-input-channel-2" vertex="1">
           <mxGeometry x="28" y="14" width="7" height="7" as="geometry" />
